@@ -1,0 +1,16 @@
+{
+  "name": "dev-notes-pro-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Dev Notes Pro",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --watch --env-file-if-exists=.env server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "razorpay": "^2.9.6"
+  }
+}

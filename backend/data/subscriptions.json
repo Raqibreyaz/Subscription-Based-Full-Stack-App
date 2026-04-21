@@ -1,0 +1,34 @@
+[
+  {
+    "id": "sub_Sg6tXeuLj5ZikR",
+    "planId": "plan_Sg5oJKCAveKZFE",
+    "timestamp": "2026-04-21T10:29:53.493Z",
+    "userEmail": "alex@devnotespro.test",
+    "status": "created",
+    "eventType": "subscription.created"
+  },
+  {
+    "id": "sub_Sg6tXeuLj5ZikR",
+    "planId": "plan_Sg5oJKCAveKZFE",
+    "timestamp": "2026-04-21T10:30:22.982Z",
+    "userEmail": "alex@devnotespro.test",
+    "status": "active",
+    "eventType": "subscription.charged"
+  },
+  {
+    "id": "sub_Sg6tXeuLj5ZikR",
+    "planId": "plan_Sg5oJKCAveKZFE",
+    "timestamp": "2026-04-21T10:30:22.983Z",
+    "userEmail": "alex@devnotespro.test",
+    "status": "active",
+    "eventType": "subscription.activated"
+  },
+  {
+    "id": "sub_Sg6tXeuLj5ZikR",
+    "planId": "plan_Sg5oJKCAveKZFE",
+    "timestamp": "2026-04-21T10:30:23.042Z",
+    "userEmail": "alex@devnotespro.test",
+    "status": "active",
+    "eventType": "subscription.authenticated"
+  }
+]

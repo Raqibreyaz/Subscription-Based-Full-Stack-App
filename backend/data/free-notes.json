@@ -1,0 +1,20 @@
+[
+  {
+    "id": "free_1",
+    "title": "Getting Started with Git Rebase",
+    "content": "Interactive rebase lets you rewrite commit history. Use `git rebase -i HEAD~3` to squash, reorder, or edit your last 3 commits. It's essential for keeping a clean history before merging feature branches.",
+    "tag": "Git"
+  },
+  {
+    "id": "free_2",
+    "title": "Understanding HTTP Status Codes",
+    "content": "200 OK, 201 Created, 204 No Content — success. 301 Moved, 304 Not Modified — redirection. 400 Bad Request, 401 Unauthorized, 404 Not Found — client errors. 500 Internal Server Error — server-side. Knowing these saves hours of debugging.",
+    "tag": "HTTP"
+  },
+  {
+    "id": "free_3",
+    "title": "Environment Variables 101",
+    "content": "Never hardcode secrets. Use `.env` files locally and inject env vars in production. In Node.js, access them via `process.env.MY_VAR`. Add `.env` to `.gitignore` immediately.",
+    "tag": "DevOps"
+  }
+]

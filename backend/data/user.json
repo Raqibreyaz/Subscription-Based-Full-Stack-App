@@ -1,0 +1,12 @@
+{
+  "id": "user_001",
+  "name": "Alex Dev",
+  "email": "alex@devnotespro.test",
+  "mobile":"9876543211",
+  "subscription": {
+    "plan": "yearly",
+    "status": "active",
+    "startedAt": "2026-04-20T18:23:18.868Z",
+    "expiresAt": null
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "prem_1",
+    "title": "Database Indexing Deep Dive",
+    "content": "Indexes are data structures that speed up read queries at the cost of slower writes and extra storage. B-tree indexes handle range queries well. Hash indexes are faster for exact lookups. Always index columns used in WHERE, JOIN, and ORDER BY clauses.",
+    "tag": "Database"
+  },
+  {
+    "id": "prem_2",
+    "title": "JWT Auth: Pitfalls to Avoid",
+    "content": "Store JWTs in httpOnly cookies, not localStorage. Set short expiry times and use refresh tokens. Always validate the signature server-side. Never put sensitive data in the payload — it\u2019s base64-encoded, not encrypted.",
+    "tag": "Security"
+  },
+  {
+    "id": "prem_3",
+    "title": "Docker Compose for Local Dev",
+    "content": "Define multi-container setups in a single YAML file. Use `volumes` for live code reloading, `depends_on` for startup order, and `networks` for service isolation. Run `docker compose up -d` and your entire stack spins up in seconds.",
+    "tag": "DevOps"
+  },
+  {
+    "id": "prem_4",
+    "title": "React Performance Patterns",
+    "content": "Use React.memo for expensive pure components. Wrap callbacks in useCallback and derived values in useMemo. Avoid anonymous functions in JSX props. Profile with React DevTools Profiler before optimizing — measure first, optimize second.",
+    "tag": "React"
+  },
+  {
+    "id": "prem_5",
+    "title": "Designing REST APIs That Don\u2019t Suck",
+    "content": "Use nouns for resources (`/users`), not verbs (`/getUsers`). Return proper status codes. Support filtering via query params. Version your API (`/v1/`). Paginate list endpoints. Document with OpenAPI/Swagger. Consistency beats cleverness.",
+    "tag": "API Design"
+  }
+]

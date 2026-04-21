@@ -1,0 +1,16 @@
+[
+  {
+    "id": "plan_Sg5oJKCAveKZFE",
+    "period": "yearly",
+    "description": "Pay per Year",
+    "amount": 399900,
+    "name": "Yearly"
+  },
+  {
+    "id": "plan_Sg5nRhV284eTns",
+    "period": "monthly",
+    "description": "Pay per month",
+    "amount": 49900,
+    "name": "Monthly"
+  }
+]
